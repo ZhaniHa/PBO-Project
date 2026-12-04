@@ -1,0 +1,12 @@
+# Compiled Java outputs
+out/
+*.class
+sources.txt
+
+# Local documentation & presentation assets
+docs/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+nbproject/private/
